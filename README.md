@@ -80,6 +80,16 @@ A keyword in a comment triggers a public reply and a private DM through the Meta
 
 </td>
 </tr>
+<tr>
+<td colspan="2" valign="top">
+
+#### 🤖 [Instagram AI Community Manager](https://github.com/Alikousha/n8n-automations/tree/main/instagram-ai-community-manager) · *showcase*
+Runs a client's Instagram DMs and comments in production: AI answers grounded in official sources, keyword comments get the matching guide link for that exact post, a follower gate, guardrails and overload handling.
+
+`AI agent` `Meta Graph API` `Gemini` `n8n` · *not open source*
+
+</td>
+</tr>
 </table>
 
 ---
