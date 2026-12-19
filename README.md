@@ -6,6 +6,7 @@
   <a href="https://elaiguide.com"><img src="https://img.shields.io/badge/elaiguide.com-0B0B0B?style=for-the-badge&logoColor=D4A84B&labelColor=0B0B0B&color=D4A84B" alt="elaiguide.com"></a>
   <a href="https://github.com/Alikousha/n8n-automations"><img src="https://img.shields.io/badge/Portfolio-n8n%20automations-0B0B0B?style=for-the-badge&logo=n8n&logoColor=EA4B71&labelColor=0B0B0B&color=1C1A17" alt="Portfolio"></a>
   <img src="https://img.shields.io/badge/Open%20to%20roles-Germany%202027-0B0B0B?style=for-the-badge&labelColor=0B0B0B&color=1C1A17" alt="Open to roles in Germany">
+  <a href="https://github.com/Alikousha/n8n-automations/releases/latest"><img src="https://img.shields.io/github/v/release/Alikousha/n8n-automations?style=for-the-badge&label=Latest%20release&labelColor=0B0B0B&color=D4A84B" alt="Latest release"></a>
 </p>
 
 ---
