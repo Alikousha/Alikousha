@@ -17,7 +17,7 @@ I design and run **production AI automations** for small and mid-sized businesse
 
 My rule for every system: **AI only where it adds value, deterministic code everywhere it must be right.** Totals, dates, duplicates and business rules are checked in code, every external action has a guard, and a person approves what matters.
 
-🔨 **Currently building** (Dec 2026): [AI Lead Follow-up](https://github.com/Alikousha/n8n-automations/tree/main/ai-lead-follow-up): a personal first reply to every website lead within a minute (DE/EN) and polite follow-ups on day 2 and 5, with unit-tested code nodes.
+🔨 **Currently building** (Dec 2026): [E-Rechnung Autopilot](https://github.com/Alikousha/n8n-automations/tree/main/e-rechnung-autopilot): German credit notes are now recognised and booked correctly in the accounting export, and approval, reminders and export have unit tests that run on every push.
 
 <table>
 <tr>
